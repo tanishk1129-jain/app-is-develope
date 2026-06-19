@@ -1,0 +1,6 @@
+{
+  "name": "Festivities",
+  "description": "An application featuring falling snowflakes and floating balloons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
